@@ -1,0 +1,5 @@
+Store all money as whole cents, never as decimals. Convert text like "10.00" to cents without floating point.
+
+To split an expense equally, divide the cents by the number of people and round down; hand out the leftover cents one at a time, always in the same order of people. After every split, check that the parts add up exactly to the total.
+
+Write a test that splits 10,000 random amounts between 2 and 8 people and checks every total.
