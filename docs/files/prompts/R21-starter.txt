@@ -1,0 +1,2 @@
+Make me a web page for my shop as a single HTML file, with CSS and JavaScript and no server. It reads the products from this Google Sheets CSV link: [paste your link]
+The columns are name, price and stock. Show each product in a card with its name and price. If stock is 0, show "Sold out" and disable its Add button. Read the link again every time the page loads, without using an old cached copy.

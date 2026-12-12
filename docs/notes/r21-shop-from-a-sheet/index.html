@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Linnet Builds | R21: My shop&#x27;s prices live in a sheet</title><meta name="description" content="Built, tried, written down."><link rel="canonical" href="https://linnetbuilds.github.io/notes/notes/r21-shop-from-a-sheet/"><link rel="alternate" hreflang="es" href="https://linnetbuilds.github.io/notes/es/notas/r21-shop-from-a-sheet/index.html"><meta property="og:title" content="Linnet Builds | R21: My shop&#x27;s prices live in a sheet"><meta property="og:type" content="article"><meta property="og:url" content="https://linnetbuilds.github.io/notes/notes/r21-shop-from-a-sheet/"><meta property="og:image" content="https://linnetbuilds.github.io/notes/assets/social-card.png"><meta property="og:description" content="Built, tried, written down."><link rel="icon" href="../../assets/mark.png"><link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script></head><body>
+<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="wordmark" href="../../index.html"><img src="../../assets/mark.png" alt="" width="36" height="36">linnet builds.</a><nav class="main-nav" aria-label="Main navigation"><a href="../../videos/index.html">Videos</a><a href="../index.html">Notes</a><a href="../../resources/index.html">Resources</a><a href="../../about/index.html">About</a><a class="github-link" href="https://github.com/linnetbuilds/notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.1c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.2.8 3.28.12.1-.73.4-1.23.72-1.52-2.49-.28-5.1-1.25-5.1-5.54 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15A10.7 10.7 0 0 1 12 5.35c.95 0 1.9.13 2.79.38 2.13-1.44 3.07-1.15 3.07-1.15.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.62 5.26-5.12 5.54.4.35.76 1.03.76 2.08v3.92c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>GitHub</a></nav><a class="lang-link" href="../../es/notas/r21-shop-from-a-sheet/index.html" lang="es" hreflang="es" aria-label="Leer en español"><strong>EN</strong> / ES</a></div></header>
+<main id="main" class="wrap"><header class="article-header"><p class="breadcrumb"><a href="../index.html">Notes</a> / R21</p><h1>R21: My shop&#x27;s prices live in a sheet</h1><div class="article-meta"><span>2026-12-11</span><span>R21 · EN</span><a href="https://github.com/linnetbuilds/notes/blob/main/posts/R21-shop-from-a-sheet.md">View on GitHub ↗</a></div></header><div class="article-layout"><aside class="toc"><p class="meta">In this note</p><ol><li><a href="#the-three-steps">The three steps</a></li><li><a href="#measured">Measured</a></li><li><a href="#cost-prices-as-of-dec-2026">Cost (prices as of Dec 2026)</a></li><li><a href="#try-it">Try it</a></li><li><a href="#gotchas">Gotchas</a></li></ol><a class="source-link" href="https://github.com/linnetbuilds/notes/blob/main/posts/R21-shop-from-a-sheet.md">View on GitHub ↗</a></aside><article class="prose" lang="en"><p>Changing a price in an online store shouldn't mean calling the developer. My demo hardware
+shop reads its catalog from a Google Sheet: change a cell, reload the page, the new price is
+there. Three steps.</p>
+<blockquote>
+<p><strong>This was an exercise, not a finished shop.</strong> The shop is fictional and takes no payments:
+orders go to a WhatsApp message. Before you take real orders or payments, get a security
+review, above all of the payment flow: who can edit the sheet, whether someone can change a
+price or a total in the browser before paying, and how the page handles what it reads, so
+attackers can't slip in fake products or links.</p>
+</blockquote>
+<h2 id="the-three-steps">The three steps</h2>
+<ol>
+<li><strong>A Google Sheet with one row per product.</strong> Columns for the name, the price and the stock.
+Set File &gt; Settings &gt; Locale to United States so prices use a dot (8.75).</li>
+<li><strong>File &gt; Share &gt; Publish to web.</strong> Pick the sheet and &quot;Comma-separated values (.csv)&quot;,
+then Publish and copy the link.</li>
+<li><strong>Ask your AI for a page that reads that link.</strong> The prompt is below.</li>
+</ol>
+<h2 id="measured">Measured</h2>
+<p>On 2026-12-11 I changed the hammer in the demo sheet from 8.75 to 9.50 and reloaded the shop:
+the first reload showed $9.50. My shop reads the sheet's share link (anyone with the link can
+view). A &quot;Publish to web&quot; link can take a few minutes to show an edit: Google republishes it
+on its own schedule.</p>
+<h2 id="cost-prices-as-of-dec-2026">Cost (prices as of Dec 2026)</h2>
+<p><strong>$0</strong>: Google Sheets is free, and my demo shop runs on my laptop. To put a page online you
+need somewhere to host it; many static hosts have free plans, check their limits.</p>
+<h2 id="try-it">Try it</h2>
+<p>Paste this into your AI and replace the link and the column names with yours.</p>
+<p>Tested 2026-12-11 with Claude Code on the demo sheet (its Spanish column names in the prompt): the page showed all 12 products with
+their prices, and the one product with stock 0 showed &quot;Sold out&quot; with its button disabled.</p>
+<pre><code class="language-text">Make me a web page for my shop as a single HTML file, with CSS and JavaScript and no server. It reads the products from this Google Sheets CSV link: [paste your link]
+The columns are name, price and stock. Show each product in a card with its name and price. If stock is 0, show &quot;Sold out&quot; and disable its Add button. Read the link again every time the page loads, without using an old cached copy.
+</code></pre>
+<h2 id="gotchas">Gotchas</h2>
+<ul>
+<li><strong>Open the page from a web address, not by double-clicking the file.</strong> Opened as a file,
+the browser blocked the sheet in my test. A free static host, or a local server like
+<code>python3 -m http.server</code>, works.</li>
+<li><strong>Everything in that sheet is public</strong> to anyone with the link. Prices and stock only:
+never customer data.</li>
+<li><strong>Don't reorder rows while people have items in a cart</strong> if your page saves the cart by row
+number. Mine does; the price is always read again from the sheet.</li>
+</ul>
+<hr />
+<p><strong>En español:</strong> Mi tienda demo lee su catálogo de una hoja de Google: cambias una celda,
+recargas y aparece el precio nuevo. Tres pasos: una fila por producto (nombre, precio, stock),
+Archivo &gt; Compartir &gt; Publicar en la web como CSV, y pedirle a tu IA una página que lea ese
+enlace (el prompt de arriba, en inglés, probado el 2026-12-11). Ábrela desde una dirección web,
+no con doble clic. Fue un ejercicio con una tienda ficticia y sin pagos: antes de cobrar de
+verdad, haz una revisión de seguridad, sobre todo de los pagos. Costo: $0 (precios a dic 2026).</p>
+<div class="post-next"><a href="../index.html">← All notes</a><a href="../../resources/index.html">Resources ↗</a></div></article></div></main><footer class="site-footer"><div class="wrap"><div class="footer-inner"><a class="wordmark" href="../../index.html">linnet builds.</a><span class="footer-note">Built, tried, written down.</span><div class="footer-links"><a href="https://www.instagram.com/linnetbuilds/">Instagram</a><a href="https://www.tiktok.com/@linnetbuilds">TikTok</a><a href="https://www.youtube.com/@linnetbuilds">YouTube</a><a href="https://github.com/linnetbuilds/notes">GitHub</a></div></div><p class="footer-bottom">@linnetbuilds · Open notes. No email required. · <a href="../../assets/licenses/index.txt">Font licenses</a></p></div></footer></body></html>

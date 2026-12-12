@@ -1,5 +1,6 @@
 {
   "public_codes": [
+    "R21",
     "R15",
     "R12",
     "R11",
@@ -16,6 +17,7 @@
     "R01"
   ],
   "source_sha256": {
+    "posts/R21-shop-from-a-sheet.md": "ab18927c5db7cff4fd4808a94557cb7cc58b19d55829510306628187ad667614",
     "posts/R15-split-cents.md": "ad59276d655809b201030154182ec7a3cb22b2d8b1b97f3767bff4ec71eb3103",
     "posts/R15-split-cents.md#es": "b16a3749f4ee5828f01d97d1795a5a27fd7c4e199b6c27e7180a31d3459ea5ed",
     "posts/R12-screen-check.md": "1b923a55710f6ea73393cb0a0e326730f11392ac709b5b41e9d6d9767afeb44a",
@@ -78,6 +80,7 @@
     "es/notas/r11-morning-digest/index.html",
     "es/notas/r12-screen-check/index.html",
     "es/notas/r15-split-cents/index.html",
+    "es/notas/r21-shop-from-a-sheet/index.html",
     "es/notas/r38-interview-plan/index.html",
     "es/recursos/index.html",
     "es/videos/index.html",
@@ -104,11 +107,13 @@
     "notes/r11-morning-digest/index.html",
     "notes/r12-screen-check/index.html",
     "notes/r15-split-cents/index.html",
+    "notes/r21-shop-from-a-sheet/index.html",
     "notes/r38-interview-plan/index.html",
     "resources/index.html",
     "videos/index.html"
   ],
   "short_links": [
+    "r21",
     "r15",
     "r12",
     "r11",
