@@ -1,0 +1,8 @@
+Write a Claude Code PreToolUse hook in Python, using only the standard library, that asks my phone through a Telegram bot before Claude acts.
+- Read the bot token and my chat id from ~/.config/approve-bot/config.json. Never print or log the token.
+- Let these tools through without asking: Read, Grep, Glob, LS, TodoWrite, NotebookRead.
+- For any other tool, send me a Telegram message with the time, the tool name, the project folder and the exact request (for Bash the command; for Edit and Write the file path and the first 300 characters), with inline buttons Approve and Deny.
+- Wait up to 300 seconds for my tap. Approve allows the action; Deny or no answer denies it with a short reason.
+- If Telegram can't be reached or the config is missing, make no decision, so Claude Code asks in the terminal as usual.
+- Append every decision to outputs/approvals/log.md in the project: time, tool, request, decision.
+Then show me the settings.json entry for it, with a timeout of 330 seconds.

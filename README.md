@@ -37,6 +37,7 @@ Everything here stays free, no email needed. / Todo lo de aquí sigue gratis, si
 | [R15](posts/R15-split-cents.md) | 2026-11-27 | Split a bill without losing a cent |
 | [R38](posts/R38-interview-plan.md) | 2026-11-17 | Let the AI interview you before it plans your week |
 | [R21](posts/R21-shop-from-a-sheet.md) | 2026-12-11 | A shop whose prices live in a Google Sheet |
+| [R22](posts/R22-approve-from-phone.md) | 2026-12-14 | Approve your AI agent from your phone |
 
 New notes are added as the posts go out.
 
