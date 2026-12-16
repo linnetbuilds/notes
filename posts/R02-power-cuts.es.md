@@ -44,7 +44,7 @@ Grabación del 2026-10-18 en la demo:
 Linux, systemd, cron y Python. **$0**: todo viene
 con el sistema.
 
-El código se publica en este GitHub en diciembre, como `resume-runner`.
+El código es público: [resume-runner](https://github.com/linnetbuilds/resume-runner), gratis en GitHub.
 
 ## Pruébalo
 
@@ -104,7 +104,7 @@ Left out on purpose: notifications, job dependencies, queues.
 retries up to 6 times and leaves a done marker; cron runs the script at boot and every 30
 minutes; results are written atomically (temp file, fsync, rename). Measured on a real cut:
 the job resumed at step 50 of 180 with no input. Without atomic writes, an interrupted
-write left a 0-byte file. Cost: $0. Code coming in December.
+write left a 0-byte file. Cost: $0. Code: https://github.com/linnetbuilds/resume-runner
 
 **Try it:** the prompt above builds a small version: job files, systemd user services, up
 to 6 tries, a done marker and atomic writes. It shows the cron lines and asks before

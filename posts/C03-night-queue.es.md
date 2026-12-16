@@ -14,8 +14,8 @@ mirando. El patrón, sin los detalles de mi investigación:
 4. **Ver el avance es un solo comando:** `tail -n 1 progress.log` imprime la última línea
    del log, por ejemplo `413/1000 done`. No hace falta IA.
 
-La parte del reinicio es la misma idea de [R02](R02-power-cuts.md). Su código,
-`resume-runner`, se publica aquí en diciembre.
+La parte del reinicio es la misma idea de [R02](R02-power-cuts.md). Su código es
+público: [resume-runner](https://github.com/linnetbuilds/resume-runner).
 
 Costo: **$0.** Scripts simples, Docker Engine (código abierto) y `tail`. Nada de IA en
 ningún paso.

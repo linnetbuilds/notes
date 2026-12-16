@@ -18,8 +18,10 @@
     "R01"
   ],
   "source_sha256": {
-    "posts/R22-approve-from-phone.md": "f2317d301197eb0ddf192bed433629023807936957fd85ca7c1e186468087180",
+    "posts/R22-approve-from-phone.md": "07178cbeffcd73749f0365819be21d31141508c31c61fe9a1819520d501291e1",
+    "posts/R22-approve-from-phone.md#es": "25af867d1d9d28258c31162b39b4713e3538cd77251bbc2538dcbb1d1ca3dd1e",
     "posts/R21-shop-from-a-sheet.md": "ab18927c5db7cff4fd4808a94557cb7cc58b19d55829510306628187ad667614",
+    "posts/R21-shop-from-a-sheet.md#es": "c13df887292c33d4363b96c994879379517ef794b911650c575345695eb8aaac",
     "posts/R15-split-cents.md": "ad59276d655809b201030154182ec7a3cb22b2d8b1b97f3767bff4ec71eb3103",
     "posts/R15-split-cents.md#es": "b16a3749f4ee5828f01d97d1795a5a27fd7c4e199b6c27e7180a31d3459ea5ed",
     "posts/R12-screen-check.md": "1b923a55710f6ea73393cb0a0e326730f11392ac709b5b41e9d6d9767afeb44a",
@@ -34,8 +36,8 @@
     "resources/two-tools-setup/rules/codex.header.md": "1465531cf2c3b49e2ae9771630f7fb73d9d3b1db6f1794f465e686c05bb33163",
     "resources/two-tools-setup/rules/RULES.md": "02f712f127fde72292739e5c6907a9ca7e81c29c7a8f806d0e0e21cb6cda1e40",
     "resources/two-tools-setup/skills/handoff/SKILL.md": "d8c6686437fb48c5cc8f1adce36e05ed8512708b8d1d99ffcc19c16ec8c39f08",
-    "posts/C03-night-queue.md": "3adf0b5a2ab72c8bd408e3b5c8c7b59e03770543e473a6e3a25b3615e17683ff",
-    "posts/C03-night-queue.md#es": "2b3c65cb2cf65937151b2cd0f5002472bb7900f0fbd5fa5b7d52a21295db1fac",
+    "posts/C03-night-queue.md": "47ea2bf8944a0ae70af3f908e2e2692f886d7fdbb93ea4a2437adaec3eb1bc00",
+    "posts/C03-night-queue.md#es": "d11f64529812b54e6703538be9b02a301cf1a9825fe247dd23489e656d5039ac",
     "posts/R07-voice-todo.md": "6fa4dc8762cc02d5f00d5f9db0cbf08e1a4603d2f1c8154e317cd03bc59779ac",
     "posts/R07-voice-todo.md#es": "ede1c22dc0be244f54e542558679b64c2a24ef199dab48a676161f1c13e6a657",
     "posts/R06-bibliography.md": "a801070f4ec003f0aeca7378e4d8bc34de7a21426bd53515ebb5c8d24c4a450f",
@@ -51,8 +53,8 @@
     "resources/agent-rules/README.md": "9c21796a4585f1af825ab3802a9a008989403f5518a8fc2b0707be198a2fd6eb",
     "resources/agent-rules/RULES.es.md": "c7402e8f631721874f0104ec3c820dae20ddc9a51a29892ef54fb3c2b5012736",
     "resources/agent-rules/RULES.md": "ab4d7c7dd336cd771912d923e375be953b7321705bb794e395fe190be44acf81",
-    "posts/R02-power-cuts.md": "be90908f1c4183e521fc2926517061fafa4231b36687dcfda903cd43f99b9602",
-    "posts/R02-power-cuts.md#es": "bbf9023b9548f940b3ebe1a44def42b524c2f918005c83ef083a344409797a29",
+    "posts/R02-power-cuts.md": "02cdc35ad5db3c09f84b66d5a75b769690237c5fdb0d5f05f672f3f1a8974b08",
+    "posts/R02-power-cuts.md#es": "80f93f7feed170fc3c435715c6e42ae55058ceeb29521a22c2fa551367fcd10d",
     "posts/R01-paper-to-wiki.md": "e82d40d42e2ab57666cdd2e1ebee29f81b52e25c0d9a68e6e83f6a5be9cfa1c0",
     "posts/R01-paper-to-wiki.md#es": "e1787be85e72f71249034e96f60b4618965976b7099825480d4a8e7ab5073652"
   },
@@ -85,8 +87,6 @@
     "es/notas/r21-shop-from-a-sheet/index.html",
     "es/notas/r22-approve-from-phone/index.html",
     "es/notas/r38-interview-plan/index.html",
-    "es/recursos/index.html",
-    "es/videos/index.html",
     "index.html",
     "library/agent-rules/index.html",
     "library/agent-rules/rules-es/index.html",
@@ -112,9 +112,7 @@
     "notes/r15-split-cents/index.html",
     "notes/r21-shop-from-a-sheet/index.html",
     "notes/r22-approve-from-phone/index.html",
-    "notes/r38-interview-plan/index.html",
-    "resources/index.html",
-    "videos/index.html"
+    "notes/r38-interview-plan/index.html"
   ],
   "short_links": [
     "r22",

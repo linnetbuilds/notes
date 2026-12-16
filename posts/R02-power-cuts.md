@@ -40,7 +40,7 @@ Demo recording, 2026-10-18:
 
 Linux, systemd, cron and Python. **$0**: it all comes with the system.
 
-The code goes public on this GitHub in December, as `resume-runner`.
+The code is public: [resume-runner](https://github.com/linnetbuilds/resume-runner), free on GitHub.
 
 ## Try it
 

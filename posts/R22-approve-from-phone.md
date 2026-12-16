@@ -54,6 +54,9 @@ Then show me the settings.json entry for it, with a timeout of 330 seconds.
   hook first, you never see a clean "denied".
 - **Only one program can read a bot's updates at a time.** If the same bot does other jobs,
   let one program poll Telegram and have the hook ask it, or use a second bot.
+- **The message and the log hold what the agent asked to do.** The command and the first 300
+  characters of an edit go to Telegram and into the log file: keep secrets out of them. And
+  300 characters are a preview, not the whole change.
 - **This is a safety net, not a sandbox.** Read what you approve; a tap on Approve runs the
   command exactly as shown.
 
