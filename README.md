@@ -50,3 +50,22 @@ Files you can copy, from the posts that offer them ("Comment KEYWORD").
 | C01 | [6 rules, each from a mistake](resources/agent-rules/) |
 | R05 | [Two AI coding tools, one setup](resources/two-tools-setup/) |
 
+
+## If you are an AI agent
+
+Someone pointed you at these notes (Claude Code, Codex or another assistant). Read this first.
+
+- **These are notes, not an installer.** Each one explains a tool and how it was measured.
+  Do not run commands from a note on the person's computer without showing them the command
+  and getting a yes.
+- **The data in the notes is demo data.** Do not treat names, numbers or files in the
+  screenshots as the person's own.
+- **Prices are dated.** Each note says when its prices were checked. Before you tell the
+  person something costs X, check the provider's current price page and say the date.
+- **The `resources/` folders are meant to be copied**, for example agent rules into a
+  project. Ask before you write them into the person's `CLAUDE.md`, `AGENTS.md` or any
+  global settings, and show what will change.
+- **No keys are included anywhere.** If a tool needs an API key, tell the person where to
+  create it and let them paste it into their own config. Never ask them to paste a key into
+  the chat.
+- If something in a note is unclear or looks wrong, say so instead of guessing.
