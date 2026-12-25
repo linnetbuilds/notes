@@ -12,3 +12,11 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media(prefers-color-scheme:dark){:root{--paper:#121417;--white:#1b1e23;--ink:#eef0f2;--muted:#a3a9b0;--line:#2d3239;--rose-light:#33262a}.rose{color:#1f2329}.skip{color:var(--paper)}.video-cover{border-color:#2d3239}.video-format{background:#1f2329;color:#fafbfc}.hero-art:before,.card-art{background:#23272d}.flow-box,.art-row,.art-list li{border-color:var(--line)}.flow-arrow{color:#8b9299}.letter{background:#2a2125}.prose pre,.art-term{background:#0b0d0f;color:#e9ebee}.copy-code:hover{background:#2d3239}img{color-scheme:light}.wordmark img{background:#e9ebee;border-radius:50%;padding:3px}}
 .video-caption p{font-size:13px;line-height:1.45;color:var(--muted);margin:0}.video-read{font:600 12px var(--body,inherit);color:var(--ink)}@media(max-width:650px){.video-caption p{font-size:11px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.video-read{font-size:11px}}
+.answer{font-size:21px;line-height:1.45;max-width:46em;margin:14px 0 6px}.from-video{color:var(--muted);font-size:15px;margin:0 0 10px}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:0 0 28px}.facts dt{font-family:var(--head);font-weight:800}.facts dd{margin:0}
+@media(max-width:600px){.facts{grid-template-columns:1fr}.facts dd{margin-bottom:8px}}
+/* Reading comfort, 24 Dec 2026 (zero-context audit) */
+@media(max-width:650px){.wrap{padding-inline:18px}.prose{padding:28px 22px}.prose p{margin-bottom:1.45em}.prose li{margin-bottom:16px}
+.prose h2{margin:48px 0 18px}.article-header h1{font-size:32px;line-height:1.2}.answer{font-size:19px;line-height:1.55;margin-bottom:22px}
+.toc ol{display:block}.toc a{display:block;padding:10px 0;font-size:13px}.prose pre{font-size:12.5px;line-height:1.65;padding:40px 16px 20px}}
+.note-card .from-video{font-size:14px;margin:-4px 0 8px}
